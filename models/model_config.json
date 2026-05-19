@@ -1,0 +1,44 @@
+{
+  "metadata": {
+    "timestamp": "2026-05-19T20:13:14.900961",
+    "processing_phase": "Model Definition",
+    "notebook": "06_model_definition.ipynb"
+  },
+  "architecture": {
+    "model_type": "Seq2Seq with Bahdanau Attention",
+    "encoder": {
+      "type": "Bidirectional LSTM",
+      "embedding_dim": 64,
+      "hidden_dim": 128,
+      "num_layers": 2,
+      "output_dim": 256
+    },
+    "attention": {
+      "type": "Bahdanau (Additive)",
+      "input_dim": 128,
+      "source_dim": 256
+    },
+    "decoder": {
+      "type": "Unidirectional LSTM with Attention",
+      "embedding_dim": 64,
+      "hidden_dim": 128,
+      "num_layers": 2,
+      "input_dim": 320
+    }
+  },
+  "vocabulary": {
+    "source_vocab_size": 12,
+    "target_vocab_size": 14
+  },
+  "sequence_lengths": {
+    "max_source_length": 8,
+    "max_target_length": 10
+  },
+  "hyperparameters": {
+    "embedding_dim": 64,
+    "hidden_dim": 128,
+    "num_layers": 2,
+    "dropout": 0.2
+  },
+  "total_parameters": 1012879
+}

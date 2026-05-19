@@ -1,0 +1,43 @@
+{
+  "vocab_size": 12,
+  "special_tokens": {
+    "<PAD>": 0,
+    "<UNK>": 1,
+    "<EOS>": 2,
+    "<SOS>": 3
+  },
+  "token_to_id": {
+    ".": 4,
+    "is": 5,
+    "?": 6,
+    "you": 7,
+    "i": 8,
+    "machine": 9,
+    "translation": 10,
+    "this": 11,
+    "<PAD>": 0,
+    "<UNK>": 1,
+    "<EOS>": 2,
+    "<SOS>": 3
+  },
+  "id_to_token": {
+    "4": ".",
+    "5": "is",
+    "6": "?",
+    "7": "you",
+    "8": "i",
+    "9": "machine",
+    "10": "translation",
+    "11": "this",
+    "0": "<PAD>",
+    "1": "<UNK>",
+    "2": "<EOS>",
+    "3": "<SOS>"
+  },
+  "metadata": {
+    "language": "English",
+    "total_unique_tokens": 36,
+    "min_frequency_threshold": 2,
+    "coverage_95_percent": 0.44
+  }
+}

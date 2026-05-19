@@ -1,0 +1,82 @@
+{
+  "metadata": {
+    "total_sentences": 8,
+    "timestamp": "2026-05-19T08:37:01.285834",
+    "source_language": "English",
+    "target_language": "French",
+    "quality_score": 100.0
+  },
+  "source_stats": {
+    "lengths": {
+      "mean": 5.125,
+      "median": 5.0,
+      "min": 4,
+      "max": 7,
+      "std": 0.9910312089651149,
+      "p25": 4.75,
+      "p75": 5.25,
+      "p95": 6.6499999999999995
+    },
+    "vocabulary": {
+      "unique_tokens": 35,
+      "total_tokens": 41,
+      "coverage_80": 26,
+      "coverage_90": 1,
+      "coverage_95": 1,
+      "coverage_99": 1,
+      "rare_words": 35
+    },
+    "top_10_tokens": {
+      "is": 4,
+      "i": 2,
+      "machine": 2,
+      "this": 2,
+      "hello,": 1,
+      "how": 1,
+      "are": 1,
+      "you?": 1,
+      "what": 1,
+      "your": 1
+    }
+  },
+  "target_stats": {
+    "lengths": {
+      "mean": 5.125,
+      "median": 5.0,
+      "min": 3,
+      "max": 8,
+      "std": 1.6420805617960927,
+      "p25": 4.0,
+      "p75": 5.5,
+      "p95": 7.6499999999999995
+    },
+    "vocabulary": {
+      "unique_tokens": 34,
+      "total_tokens": 41,
+      "coverage_80": 25,
+      "coverage_90": 1,
+      "coverage_95": 1,
+      "coverage_99": 1,
+      "rare_words": 34
+    },
+    "top_10_tokens": {
+      "est": 4,
+      "la": 2,
+      "traduction": 2,
+      "automatique": 2,
+      "le": 2,
+      "bonjour,": 1,
+      "comment": 1,
+      "allez-vous?": 1,
+      "quel": 1,
+      "votre": 1
+    }
+  },
+  "quality_metrics": {
+    "exact_duplicates": 0,
+    "near_duplicates": 0,
+    "length_outliers": 0,
+    "very_short_source": 0,
+    "very_short_target": 0
+  }
+}

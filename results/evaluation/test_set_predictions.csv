@@ -1,0 +1,2 @@
+index,source,reference,predicted,source_length,target_length
+0,machine translation is <UNK> <UNK> .,la traduction automatique est <UNK> <UNK> <UNK> .,,6,8

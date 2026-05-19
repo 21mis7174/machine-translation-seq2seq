@@ -1,0 +1,53 @@
+{
+  "dataset_info": {
+    "total_sentences": 8,
+    "timestamp": "2026-05-18T21:20:25.169171",
+    "data_retention_rate": 100.0
+  },
+  "source_language": {
+    "unique_tokens": 37,
+    "total_tokens": 41,
+    "vocabulary_size": 37,
+    "avg_tokens_per_sentence": 5.125,
+    "min_tokens_per_sentence": 4,
+    "max_tokens_per_sentence": 7,
+    "median_tokens_per_sentence": 5.0,
+    "std_tokens_per_sentence": 0.9910312089651149,
+    "avg_chars_per_sentence": 31.375,
+    "top_10_tokens": {
+      "is": 4,
+      "I": 2,
+      "Hello,": 1,
+      "how": 1,
+      "are": 1,
+      "you?": 1,
+      "What": 1,
+      "your": 1,
+      "name?": 1,
+      "am": 1
+    }
+  },
+  "target_language": {
+    "unique_tokens": 36,
+    "total_tokens": 41,
+    "vocabulary_size": 36,
+    "avg_tokens_per_sentence": 5.125,
+    "min_tokens_per_sentence": 3,
+    "max_tokens_per_sentence": 8,
+    "median_tokens_per_sentence": 5.0,
+    "std_tokens_per_sentence": 1.6420805617960927,
+    "avg_chars_per_sentence": 38.0,
+    "top_10_tokens": {
+      "est": 4,
+      "traduction": 2,
+      "automatique": 2,
+      "Bonjour,": 1,
+      "comment": 1,
+      "allez-vous?": 1,
+      "Quel": 1,
+      "votre": 1,
+      "nom?": 1,
+      "J'apprends": 1
+    }
+  }
+}

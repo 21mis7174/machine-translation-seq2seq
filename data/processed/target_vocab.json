@@ -1,0 +1,47 @@
+{
+  "vocab_size": 14,
+  "special_tokens": {
+    "<PAD>": 0,
+    "<UNK>": 1,
+    "<EOS>": 2,
+    "<SOS>": 3
+  },
+  "token_to_id": {
+    ".": 4,
+    "est": 5,
+    "?": 6,
+    "automatique": 7,
+    "-": 8,
+    "vous": 9,
+    "j'": 10,
+    "la": 11,
+    "traduction": 12,
+    "le": 13,
+    "<PAD>": 0,
+    "<UNK>": 1,
+    "<EOS>": 2,
+    "<SOS>": 3
+  },
+  "id_to_token": {
+    "4": ".",
+    "5": "est",
+    "6": "?",
+    "7": "automatique",
+    "8": "-",
+    "9": "vous",
+    "10": "j'",
+    "11": "la",
+    "12": "traduction",
+    "13": "le",
+    "0": "<PAD>",
+    "1": "<UNK>",
+    "2": "<EOS>",
+    "3": "<SOS>"
+  },
+  "metadata": {
+    "language": "French",
+    "total_unique_tokens": 40,
+    "min_frequency_threshold": 2,
+    "coverage_95_percent": 0.47368421052631576
+  }
+}

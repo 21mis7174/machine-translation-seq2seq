@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "timestamp": "2026-05-19T19:42:45.536872",
+    "input_file": "/home/uday/Documents/offCampus_placement_assignments/data_science_portfolio/Projects/01_NLP/machine_translation/data/processed/tokenized_corpus.pkl",
+    "processing_phase": "Data Preparation & Batching",
+    "notebook": "05_data_preparation.ipynb"
+  },
+  "split_configuration": {
+    "train_ratio": 0.8,
+    "val_ratio": 0.1,
+    "test_ratio": 0.1,
+    "stratification": "sentence_length",
+    "random_seed": 42
+  },
+  "split_statistics": {
+    "train": {
+      "count": 6,
+      "source_min": 5,
+      "source_max": 8,
+      "source_avg": 6.333333333333333,
+      "target_min": 5,
+      "target_max": 10,
+      "target_avg": 7.166666666666667
+    },
+    "val": {
+      "count": 1,
+      "source_min": 6,
+      "source_max": 6,
+      "source_avg": 6.0,
+      "target_min": 6,
+      "target_max": 6,
+      "target_avg": 6.0
+    },
+    "test": {
+      "count": 1,
+      "source_min": 6,
+      "source_max": 6,
+      "source_avg": 6.0,
+      "target_min": 8,
+      "target_max": 8,
+      "target_avg": 8.0
+    }
+  },
+  "padding_info": {
+    "max_source_length": 8,
+    "max_target_length": 10,
+    "pad_token_id": 0,
+    "pad_token": "<PAD>"
+  },
+  "vocabulary_info": {
+    "source_vocab_size": 12,
+    "target_vocab_size": 14,
+    "unk_token_id": 1,
+    "unk_token": "<UNK>"
+  }
+}

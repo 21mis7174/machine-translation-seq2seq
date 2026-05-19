@@ -1,0 +1,59 @@
+{
+  "metadata": {
+    "timestamp": "2026-05-19T08:45:52.262501",
+    "input_file": "/home/uday/Documents/offCampus_placement_assignments/data_science_portfolio/Projects/01_NLP/machine_translation/data/processed/corpus_loaded.csv",
+    "output_file": "/home/uday/Documents/offCampus_placement_assignments/data_science_portfolio/Projects/01_NLP/machine_translation/data/processed/corpus_cleaned.csv",
+    "processing_phase": "Text Preprocessing & Cleaning",
+    "notebook": "03_preprocessing.ipynb"
+  },
+  "statistics": {
+    "input": {
+      "total_sentences": 8,
+      "source_avg_length_chars": 31.38,
+      "target_avg_length_chars": 38.0,
+      "source_avg_tokens": 5.12,
+      "target_avg_tokens": 5.12
+    },
+    "output": {
+      "total_sentences": 8,
+      "source_avg_length_chars": 31.38,
+      "target_avg_length_chars": 38.0,
+      "source_avg_tokens": 5.12,
+      "target_avg_tokens": 5.12
+    },
+    "data_retention_rate_percent": 100.0
+  },
+  "changes": {
+    "exact_duplicates_removed": 0,
+    "near_duplicates_removed": 0,
+    "short_sentences_filtered": 0,
+    "long_sentences_filtered": 0,
+    "character_cleaning_affected": 0
+  },
+  "cleaning_steps": [
+    {
+      "step": "Character-level cleaning",
+      "items_affected": 0
+    },
+    {
+      "step": "Format normalization",
+      "items_affected": 0
+    },
+    {
+      "step": "Language-specific cleaning",
+      "items_affected": 0
+    },
+    {
+      "step": "Exact duplicate removal",
+      "items_affected": 0
+    },
+    {
+      "step": "Near-duplicate detection",
+      "items_affected": 0
+    },
+    {
+      "step": "Length-based filtering",
+      "items_affected": 0
+    }
+  ]
+}
